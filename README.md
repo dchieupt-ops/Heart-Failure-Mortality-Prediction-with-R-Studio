@@ -34,13 +34,3 @@ This project aims to solve a key business and clinical problem:
   * Decision Tree
   * Random Forest
 
----
-
-## 📂 Repository Structure
-To replicate or review the analysis, you can explore the files structured as follows:
-
-├── heart_failure_data.csv          # Cleaned dataset from UCI Repository
-├── Heart_Failure_Code.R            # R Script containing Data Pre-processing, Modeling & Evaluation
-├── OPMA 419 Final report.pdf       # Comprehensive analytical research report
-├── Heart_Failure_Presentation.pptx # Executive team presentation deck
-└── README.md                       # Documentation (This file)
